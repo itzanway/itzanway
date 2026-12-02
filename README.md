@@ -24,11 +24,8 @@
 
 I'm a **B.Tech CSE student at IIIT Surat** who builds AI-integrated, production-grade systems — not just demos.
 
-- 🔬 Deep interest in **ML systems, NLP pipelines, and LLM application development**
+- 🔬 Deep interest in **databases, performce optimization, ML systems, NLP pipelines, and LLM application development**
 - 🏗 I build **real tools** — job automation bots, collaborative editors, scraping engines
-- 🌐 Full-stack capable: from REST APIs and WebSockets to React frontends
-- 🔁 20+ open-source contributions with **70%+ PR merge rate**
-- 🎯 Looking for: **SWE / AI-ML Engineer roles** (internship or full-time)
 
 ---
 ## Featured Projects
@@ -134,9 +131,9 @@ I'm a **B.Tech CSE student at IIIT Surat** who builds AI-integrated, production-
 
 ## 🏆 Open Source
 
-- ✅ Contributed to **20+ repositories** across ML, DevTools, and Web categories
+- ✅ Contributed to **various repositories** across ML, DevTools, and Web categories, databases
 - 🔀 **70%+ PR merge rate** — focused on meaningful, well-scoped contributions
-- 🐛 Contributions include: bug fixes, feature additions, docs improvements, test coverage
+- 🐛 Contributions include: bug fixes, feature additions, docs improvements, test coverage, performance optimization
 
 ---
 
